@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineLar</title>
+    <link rel="stylesheet" href="./home.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="" alt="">
+
+                <h1>CineLar</h1>
+                <p>Onde o cinema une pessoas</p>
+            </div>
+            <nav class="nav">
+                <a href="#sobre">Sobre</a>
+                <a href="#destaques">Destaques</a>
+                <a href="#cadastro">Cadastre-se</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="conteudo">
+            <div class="container conteudo-card">
+                <h2>Bem-vindo ao CineLar</h2>
+                <p>O lugar onde você compartilha suas histórias favoritas de filmes, séries e documentários.
+                    Conheça, curta, comente e conecte-se com uma comunidade apaixonada por cinema.</p>
+                <a href="#cadastro" class="btn-primary">Comece a compartilhar</a>
+            </div>
+            <div class="conteudo-imagem">
+                <img src="" alt="">
+
+            </div>
+        </section>
+
+        <section id="destaques" class="destaques">
+            <div class="container">
+                <h3>Destaques do CineLar</h3>
+                <div class="cards">
+                    <article class="card" onclick="filtrar('todos')">
+                        <img src="" alt="todos">
+                        <h4>Todos</h4>
+
+                    </article>
+                    <article class="card" onclick="filtrar('filmes')">
+                        <img src="" alt="filmes">
+                        <h4>Filmes</h4>
+                    </article>
+
+                    <article class="card" onclick="filtrar('series')">
+                        <img src="" alt="series">
+                        <h4>Séries</h4>
+                    </article>
+
+                    <article class="card" onclick="filtrar('documentarios')">
+                        <img src="" alt="documentarios">
+                        <h4>Documentários</h4>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="cadastro" class="cadastro">
+            <div class="container">
+                <h3>Junte-se à nossa comunidade</h3>
+                <p>Cadastre-se para compartilhar seus filmes, séries e documentários favoritos.</p>
+                <form>
+                    <input type="text" placeholder="Nome" required />
+                    <input type="email" placeholder="seu e-mail" required />
+                    <input type="submit" placeholder="btn-primary" required />
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>&copy; 2025 CineLar — Onde o cinema une pessoas</p>
+        </div>
+    </footer>
+</body>
+
+</html>
